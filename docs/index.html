@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Internship Tracker</title>
+<style>
+  :root {
+    --bg: #faf9f6; --card: #ffffff; --ink: #1c1b19; --muted: #6b675f; --line: #e6e2d9;
+    --accent: #2f5d50; --accent-ink: #ffffff; --chip: #eef2ef; --new: #b4541a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514; --card: #1e1e1c; --ink: #ecebe6; --muted: #9a968c; --line: #2c2b28;
+      --accent: #7fb5a3; --accent-ink: #11201b; --chip: #25302c; --new: #e8935a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: .92rem; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  input[type=search], select { font: inherit; padding: 9px 12px; border: 1px solid var(--line);
+    border-radius: 8px; background: var(--card); color: var(--ink); }
+  input[type=search] { flex: 1 1 240px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 5px 11px;
+    border-radius: 999px; font: inherit; font-size: .85rem; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+  .tab { background: none; border: none; font: inherit; padding: 9px 14px; cursor: pointer; color: var(--muted);
+    border-bottom: 2px solid transparent; }
+  .tab[aria-selected=true] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+  .meta { display: flex; justify-content: space-between; align-items: center; color: var(--muted);
+    font-size: .85rem; margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
+  .job { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+    margin-bottom: 10px; display: flex; gap: 14px; justify-content: space-between; align-items: flex-start; }
+  .job h3 { margin: 0 0 2px; font-size: 1.02rem; }
+  .job h3 a { color: var(--ink); text-decoration: none; }
+  .job h3 a:hover { text-decoration: underline; }
+  .co { color: var(--muted); font-size: .9rem; }
+  .tags { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag { background: var(--chip); font-size: .75rem; padding: 2px 8px; border-radius: 999px; }
+  .new { color: var(--new); font-weight: 600; font-size: .75rem; margin-left: 6px; }
+  .side { display: flex; flex-direction: column; gap: 6px; align-items: flex-end; min-width: 130px; }
+  .side a.apply { background: var(--accent); color: var(--accent-ink); text-decoration: none; padding: 6px 12px;
+    border-radius: 8px; font-size: .88rem; }
+  .side select { font-size: .85rem; padding: 5px 8px; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; margin: 22px 0 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+  .links a { font-size: .85rem; color: var(--accent); }
+  .warn { background: var(--chip); border-radius: 8px; padding: 8px 12px; font-size: .85rem; margin-bottom: 12px; }
+  button.plain { font: inherit; font-size: .85rem; background: none; border: 1px solid var(--line); color: var(--ink);
+    border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+  @media (max-width: 560px) { .job { flex-direction: column; } .side { align-items: flex-start; flex-direction: row; flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Internship Tracker</h1>
+  <p class="sub" id="updated">Loading…</p>
+  <div id="warn"></div>
+
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search title or company…" aria-label="Search">
+    <select id="sort" aria-label="Sort">
+      <option value="new">Newest first</option>
+      <option value="company">Company A–Z</option>
+    </select>
+    <select id="newOnly" aria-label="Recency">
+      <option value="0">Any time</option>
+      <option value="3">Last 3 days</option>
+      <option value="7">Last 7 days</option>
+      <option value="30">Last 30 days</option>
+    </select>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Fields"></div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-all" aria-selected="true">All listings</button>
+    <button class="tab" role="tab" id="tab-tracked" aria-selected="false">My tracker (<span id="trackedCount">0</span>)</button>
+  </div>
+
+  <div class="meta"><span id="count"></span><button class="plain" id="export">Export my tracker (CSV)</button></div>
+  <div id="list"></div>
+
+  <details>
+    <summary>Search other boards directly</summary>
+    <p class="sub">Not every employer publishes through the boards this site watches. These open prefilled searches elsewhere.</p>
+    <div id="quick"></div>
+  </details>
+</div>
+
+<script>
+(function () {
+  var STATUSES = ["", "Saved", "Applied", "Follow up", "Interview", "Rejected"];
+  var state = { jobs: [], fields: [], activeTags: new Set(), view: "all" };
+  var tracker = {};
+
+  function load() { try { tracker = JSON.parse(localStorage.getItem("it-tracker") || "{}"); } catch (e) { tracker = {}; } }
+  function save() { try { localStorage.setItem("it-tracker", JSON.stringify(tracker)); } catch (e) {} }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function safeUrl(u) { return /^https?:\/\//i.test(u) ? u : "#"; }
+  function daysAgo(d) { if (!d) return 9999; return Math.floor((Date.now() - new Date(d + "T00:00:00Z").getTime()) / 86400000); }
+  function $(id) { return document.getElementById(id); }
+
+  function filtered() {
+    var q = $("q").value.trim().toLowerCase();
+    var maxAge = parseInt($("newOnly").value, 10);
+    var list = state.jobs.filter(function (j) {
+      if (state.view === "tracked" && !tracker[j.id]) return false;
+      if (q && (j.title + " " + j.company).toLowerCase().indexOf(q) < 0) return false;
+      if (state.activeTags.size && !j.tags.some(function (t) { return state.activeTags.has(t); })) return false;
+      if (maxAge && daysAgo(j.first_seen) > maxAge) return false;
+      return true;
+    });
+    if ($("sort").value === "company") list.sort(function (a, b) { return a.company.localeCompare(b.company); });
+    return list;
+  }
+
+  function render() {
+    var list = filtered();
+    $("count").textContent = list.length + " listing" + (list.length === 1 ? "" : "s");
+    $("trackedCount").textContent = Object.keys(tracker).length;
+    if (!list.length) {
+      $("list").innerHTML = '<div class="empty">' + (state.view === "tracked"
+        ? "Nothing tracked yet. Use the status menu on any listing."
+        : "No listings match these filters.") + "</div>";
+      return;
+    }
+    $("list").innerHTML = list.map(function (j) {
+      var isNew = daysAgo(j.first_seen) <= 3;
+      var opts = STATUSES.map(function (s) {
+        return '<option value="' + s + '"' + ((tracker[j.id] || "") === s ? " selected" : "") + ">" + (s || "Track…") + "</option>";
+      }).join("");
+      return '<div class="job"><div><h3><a href="' + esc(safeUrl(j.url)) + '" target="_blank" rel="noopener">' + esc(j.title) + "</a>" +
+        (isNew ? '<span class="new">NEW</span>' : "") + "</h3>" +
+        '<div class="co">' + esc(j.company) + " · " + esc(j.location) + (j.posted ? " · posted " + esc(j.posted) : "") + "</div>" +
+        '<div class="tags">' + j.tags.map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join("") + "</div></div>" +
+        '<div class="side"><a class="apply" href="' + esc(safeUrl(j.url)) + '" target="_blank" rel="noopener">Apply</a>' +
+        '<select data-id="' + esc(j.id) + '" aria-label="Status">' + opts + "</select></div></div>";
+    }).join("");
+  }
+
+  function renderChips() {
+    $("chips").innerHTML = state.fields.map(function (f) {
+      return '<button class="chip" aria-pressed="' + state.activeTags.has(f) + '" data-tag="' + esc(f) + '">' + esc(f) + "</button>";
+    }).join("");
+  }
+
+  function renderQuick() {
+    var out = state.fields.map(function (f) {
+      var kw = encodeURIComponent(f.toLowerCase() + " intern");
+      return '<div><strong>' + esc(f) + '</strong><div class="links">' +
+        '<a target="_blank" rel="noopener" href="https://www.linkedin.com/jobs/search/?keywords=' + kw + '">LinkedIn</a>' +
+        '<a target="_blank" rel="noopener" href="https://www.indeed.com/jobs?q=' + kw + '">Indeed</a>' +
+        '<a target="_blank" rel="noopener" href="https://www.usajobs.gov/search/results/?k=' + kw + '">USAJOBS</a>' +
+        '<a target="_blank" rel="noopener" href="https://www.idealist.org/en/?q=' + kw + '">Idealist</a>' +
+        '<a target="_blank" rel="noopener" href="https://www.google.com/search?q=' + encodeURIComponent('site:boards.greenhouse.io OR site:jobs.lever.co "' + f.toLowerCase() + ' intern"') + '">Greenhouse/Lever</a>' +
+        "</div></div>";
+    }).join("");
+    $("quick").innerHTML = out;
+  }
+
+  function exportCsv() {
+    var rows = [["Status", "Company", "Title", "Location", "Link", "Posted"]];
+    state.jobs.forEach(function (j) { if (tracker[j.id]) rows.push([tracker[j.id], j.company, j.title, j.location, j.url, j.posted]); });
+    var csv = rows.map(function (r) { return r.map(function (c) { return '"' + String(c || "").replace(/"/g, '""') + '"'; }).join(","); }).join("\n");
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+    a.download = "my-internship-tracker.csv";
+    a.click();
+  }
+
+  function setView(v) {
+    state.view = v;
+    $("tab-all").setAttribute("aria-selected", v === "all");
+    $("tab-tracked").setAttribute("aria-selected", v === "tracked");
+    render();
+  }
+
+  document.addEventListener("input", function (e) { if (e.target.id === "q") render(); });
+  document.addEventListener("change", function (e) {
+    var t = e.target;
+    if (t.id === "sort" || t.id === "newOnly") return render();
+    if (t.dataset && t.dataset.id) {
+      if (t.value) tracker[t.dataset.id] = t.value; else delete tracker[t.dataset.id];
+      save();
+      $("trackedCount").textContent = Object.keys(tracker).length;
+      if (state.view === "tracked") render();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (t.dataset && t.dataset.tag) {
+      var tag = t.dataset.tag;
+      if (state.activeTags.has(tag)) state.activeTags.delete(tag); else state.activeTags.add(tag);
+      renderChips(); render();
+    }
+  });
+  $("tab-all").onclick = function () { setView("all"); };
+  $("tab-tracked").onclick = function () { setView("tracked"); };
+  $("export").onclick = exportCsv;
+
+  load();
+  fetch("jobs.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (data) {
+    state.jobs = data.jobs || [];
+    state.fields = data.fields || [];
+    var when = data.updated ? new Date(data.updated).toLocaleString() : "unknown";
+    $("updated").textContent = "Last updated " + when + " · " + state.jobs.length + " US internships tracked";
+    if (data.errors && data.errors.length) {
+      $("warn").innerHTML = '<div class="warn">' + data.errors.length + " employer board(s) failed in the last update and are showing their previous results.</div>";
+    }
+    if (data.stats && data.stats.usajobs && data.stats.usajobs.indexOf("skipped") === 0) {
+      $("warn").innerHTML += '<div class="warn">Federal (USAJOBS) listings are off until you add a free API key. See the README.</div>';
+    }
+    renderChips(); renderQuick(); render();
+  }).catch(function () {
+    $("updated").textContent = "Couldn't load jobs.json. If you opened this file directly, serve the folder instead (see README).";
+  });
+})();
+</script>
+</body>
+</html>

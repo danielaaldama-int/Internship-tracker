@@ -1,0 +1,22 @@
+{
+ "updated": null,
+ "fields": [
+  "Legal",
+  "Consulting",
+  "Research",
+  "Advocacy",
+  "Media",
+  "Government",
+  "Journalism",
+  "Criminal Justice",
+  "Investigation",
+  "Social Impact",
+  "Forensic"
+ ],
+ "count": 0,
+ "stats": {
+  "usajobs": "skipped (set keys)"
+ },
+ "errors": [],
+ "jobs": []
+}
