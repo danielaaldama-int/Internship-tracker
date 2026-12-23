@@ -1,0 +1,44 @@
+{
+  "us_only": true,
+  "intern_regex": "\\b(intern|interns|internship|externship|fellow|fellowship|co-?op|trainee|summer (analyst|associate|law clerk)|law clerk|clerkship|student trainee|pathways)\\b",
+  "exclude_regex": "\\b(senior|sr\\.?|director|vice president|vp|principal|head of)\\b",
+  "fields": {
+    "Legal": ["law", "legal", "attorney", "paralegal", "counsel", "litigation", "judicial", "clerk", "justice"],
+    "Consulting": ["consult", "advisory", "strategy", "business analyst"],
+    "Research": ["research", "policy", "analyst", "evaluation", "data"],
+    "Advocacy": ["advocacy", "advocate", "campaign", "organizing", "civil rights", "outreach", "policy"],
+    "Media": ["media", "communications", "content", "video", "production", "editorial", "social media", "podcast"],
+    "Government": ["government", "public sector", "federal", "congress", "legislative", "public affairs"],
+    "Journalism": ["journalis", "reporter", "newsroom", "editorial", "investigative", "news", "fact-check"],
+    "Criminal Justice": ["criminal", "defender", "prosecut", "corrections", "public safety", "innocence"],
+    "Investigation": ["investigat", "intelligence", "fraud", "compliance", "due diligence", "osint"],
+    "Social Impact": ["social impact", "nonprofit", "philanthrop", "equity", "humanitarian", "community", "development"],
+    "Forensic": ["forensic", "crime lab", "evidence", "digital forensics"]
+  },
+  "usajobs": {
+    "enabled": true,
+    "keywords": ["intern", "student trainee", "legal intern", "policy intern", "investigat intern", "journalism intern"],
+    "default_tags": ["Government"]
+  },
+  "companies": [
+    {"name": "Code for America", "source": "greenhouse", "token": "codeforamerica", "tags": ["Government", "Social Impact"]},
+    {"name": "Kiva", "source": "greenhouse", "token": "kiva", "tags": ["Social Impact"]},
+    {"name": "GiveDirectly", "source": "greenhouse", "token": "givedirectly", "tags": ["Social Impact"]},
+    {"name": "Vox Media", "source": "greenhouse", "token": "voxmedia", "tags": ["Media", "Journalism"]},
+    {"name": "NPR", "source": "greenhouse", "token": "npr", "tags": ["Media", "Journalism"]},
+    {"name": "ProPublica", "source": "greenhouse", "token": "propublica", "tags": ["Journalism", "Investigation"]},
+    {"name": "The Marshall Project", "source": "greenhouse", "token": "themarshallproject", "tags": ["Journalism", "Criminal Justice"]},
+    {"name": "New America", "source": "greenhouse", "token": "newamerica", "tags": ["Research", "Advocacy"]},
+    {"name": "Wikimedia Foundation", "source": "greenhouse", "token": "wikimedia", "tags": ["Media", "Social Impact"]},
+    {"name": "Mozilla", "source": "greenhouse", "token": "mozilla", "tags": ["Advocacy", "Research"]},
+    {"name": "Khan Academy", "source": "greenhouse", "token": "khanacademy", "tags": ["Social Impact"]},
+    {"name": "Everlaw", "source": "greenhouse", "token": "everlaw", "tags": ["Legal"]},
+    {"name": "Relativity", "source": "greenhouse", "token": "relativity", "tags": ["Legal"]},
+    {"name": "Clio", "source": "greenhouse", "token": "clio", "tags": ["Legal"]},
+    {"name": "Chainalysis", "source": "greenhouse", "token": "chainalysis", "tags": ["Investigation", "Forensic"]},
+    {"name": "TRM Labs", "source": "greenhouse", "token": "trmlabs", "tags": ["Investigation", "Forensic"]},
+    {"name": "Bridgespan", "source": "greenhouse", "token": "bridgespan", "tags": ["Consulting", "Social Impact"]},
+    {"name": "Palantir", "source": "lever", "token": "palantir", "tags": ["Government", "Investigation"]},
+    {"name": "Harvey", "source": "ashby", "token": "harvey", "tags": ["Legal"]}
+  ]
+}
