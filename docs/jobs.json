@@ -1,5 +1,5 @@
 {
- "updated": null,
+ "updated": "2026-12-24T13:54:02Z",
  "fields": [
   "Legal",
   "Consulting",
@@ -13,10 +13,1213 @@
   "Social Impact",
   "Forensic"
  ],
- "count": 0,
+ "count": 86,
  "stats": {
-  "usajobs": "skipped (set keys)"
+  "employers_ok": 13,
+  "usajobs": "ok"
  },
- "errors": [],
- "jobs": []
+ "errors": [
+  {
+   "source": "Kiva",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "NPR",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "New America",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "Clio",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "Chainalysis",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "TRM Labs",
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "Bridgespan",
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13151069-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Wappapello, Missouri",
+   "url": "https://www.usajobs.gov:443/job/897828800",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13151489-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Modoc, Illinois",
+   "url": "https://www.usajobs.gov:443/job/897830900",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13147839-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Carlyle, Illinois",
+   "url": "https://www.usajobs.gov:443/job/897833500",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13150761-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Shelbyville, Illinois",
+   "url": "https://www.usajobs.gov:443/job/897842700",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13151365-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Benton, Illinois",
+   "url": "https://www.usajobs.gov:443/job/897910600",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13149613-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (Engineering and Architecture)",
+   "location": "Saint Louis, Missouri",
+   "url": "https://www.usajobs.gov:443/job/897824100",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys:27-NDTX-13149943-VNLS",
+   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "title": "Summer College Interns (Student Non-Law Volunteer)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897646200",
+   "source": "usajobs",
+   "tags": [
+    "Legal",
+    "Government"
+   ],
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Customs and Border Protection:OFO-DE-(INT)-13128398-RK",
+   "company": "Customs and Border Protection",
+   "title": "Student Trainee (Administrative & Office Support)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897128700",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Veterans Health Administration:CBSS-13150874-27-CA",
+   "company": "Veterans Health Administration",
+   "title": "Student Trainee (Administrative/Office Management)",
+   "location": "Columbia, Missouri",
+   "url": "https://www.usajobs.gov:443/job/897655500",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13147393-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Monroe City, Missouri",
+   "url": "https://www.usajobs.gov:443/job/897736400",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys:27-NDTX-13148301-V",
+   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "title": "Summer Law Interns (Student Volunteer)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897258000",
+   "source": "usajobs",
+   "tags": [
+    "Legal",
+    "Government"
+   ],
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Defense Commissary Agency:DECA-27-13149381-PW-DE",
+   "company": "Defense Commissary Agency",
+   "title": "Student Trainee (Sales Store Checker)",
+   "location": "Fort Knox, Kentucky",
+   "url": "https://www.usajobs.gov:443/job/897278100",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Bonneville Power Administration:27-BPA-0002028-13147949-INT",
+   "company": "Bonneville Power Administration",
+   "title": "Student Trainee (Electrical, Electronics, Civil, Mechanical Engineer)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897396900",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Federal Energy Regulatory Commission:FERC-OED-INTRN-27-13147625",
+   "company": "Federal Energy Regulatory Commission",
+   "title": "Student Trainee (Human Resources Administration)",
+   "location": "District of Columbia, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897037700",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-26-13148678-PI-S",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "STUDENT TRAINEE (ENGINEERING AND ARCHITECTURE)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897169700",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-26-13148408-PI-S",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "STUDENT TRAINEE (ENGINEERING AND ARCHITECTURE)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/897153900",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDE-27-13144244 PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (Environmental Protection)",
+   "location": "Boise, Idaho",
+   "url": "https://www.usajobs.gov:443/job/896620600",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Federal Energy Regulatory Commission:FERC-WIDE-INTRN-27-13144918",
+   "company": "Federal Energy Regulatory Commission",
+   "title": "Student Trainee (Legal)",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/896723900",
+   "source": "usajobs",
+   "tags": [
+    "Legal",
+    "Government"
+   ],
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:US Army Civilian Human Resources Agency:CHAR-27-13137269-PI",
+   "company": "US Army Civilian Human Resources Agency",
+   "title": "Student Trainee (Public Affairs)",
+   "location": "Fort Shafter, Hawaii",
+   "url": "https://www.usajobs.gov:443/job/896373600",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:US Army Civilian Human Resources Agency:CHAR-27-13138251-PI",
+   "company": "US Army Civilian Human Resources Agency",
+   "title": "Student Trainee (Public Affairs)",
+   "location": "Sacramento, California",
+   "url": "https://www.usajobs.gov:443/job/896380200",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Food Safety and Inspection Service:FSIS-27-MCE-13135837-RM",
+   "company": "Food Safety and Inspection Service",
+   "title": "Student Trainee (Veterinary) - Adel A. Malak Scholarship",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/896716200",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Office of the Secretary of the Interior:NIGC-27-13130791-EX-CAH",
+   "company": "Office of the Secretary of the Interior",
+   "title": "Training Program Specialist (Intern)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896065400",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Defense Finance and Accounting Service:ML-13130601-27",
+   "company": "Defense Finance and Accounting Service",
+   "title": "ACCOUNTING INTERN",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896474300",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Defense Finance and Accounting Service:ML-13130587-27",
+   "company": "Defense Finance and Accounting Service",
+   "title": "FINANCIAL MANAGEMENT INTERN",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896473200",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Bureau of Prisons/Federal Prison System:RSD-27-13136614",
+   "company": "Bureau of Prisons/Federal Prison System",
+   "title": "Psychologist (Psychology Postdoctoral Trainee)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/896483100",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Office of Personnel Management:27-CLD-13136848-IN",
+   "company": "Office of Personnel Management",
+   "title": "Student Trainee (Administrative)",
+   "location": "Boyers, Pennsylvania",
+   "url": "https://www.usajobs.gov:443/job/895905600",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Department of Housing and Urban Development Headquarters:DE-13133901-27-MW",
+   "company": "Department of Housing and Urban Development Headquarters",
+   "title": "Student Volunteer (Intern)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/895539200",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Administrative Office of the U.S. Courts:27-DAS-13130721",
+   "company": "Administrative Office of the U.S. Courts",
+   "title": "Spring 2027 Human Resources Intern",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/894914600",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-26-1310254-PI-S",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "STUDENT TRAINEE (PHYSICAL SCIENCE)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/895497600",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-26-13129451-PI-S",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "STUDENT TRAINEE (ADMINISTRATIVE AND OFFICE SUPPORT)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/895496400",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys:27-SDCA-13129663-PP",
+   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "title": "Student Trainee (Clerical)",
+   "location": "San Diego, California",
+   "url": "https://www.usajobs.gov:443/job/895237200",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "greenhouse:ProPublica:4617572006",
+   "company": "ProPublica",
+   "title": "Local Reporting Network Fellow",
+   "location": "Remote, United States",
+   "url": "https://job-boards.greenhouse.io/propublica/jobs/4617572006",
+   "source": "greenhouse",
+   "tags": [
+    "Journalism",
+    "Investigation"
+   ],
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "greenhouse:Wikimedia Foundation:8430554",
+   "company": "Wikimedia Foundation",
+   "title": "Legal Fellow (Summer 2027)",
+   "location": "Remote",
+   "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8430554",
+   "source": "greenhouse",
+   "tags": [
+    "Legal",
+    "Media",
+    "Social Impact"
+   ],
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-26-13127128-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/894510500",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Army Corps of Engineers:CEDC-26-13118283-PI",
+   "company": "U.S. Army Corps of Engineers",
+   "title": "Student Trainee (General)",
+   "location": "Iowa City, Iowa",
+   "url": "https://www.usajobs.gov:443/job/893570400",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-11-19",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:eb496d6a-a960-43d3-a09b-e3843052f54e",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Connectivity Platform and Product",
+   "location": "Denver, CO",
+   "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-11-10",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Bureau of Prisons/Federal Prison System:RSD-27-13109958",
+   "company": "Bureau of Prisons/Federal Prison System",
+   "title": "Student Trainee (Psychology) - Psychology Doctoral Intern",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/892243500",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-11-09",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Sovereign AI Systems",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-11-05",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:130ee501-bd22-4d44-b651-39581ef97743",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Connectivity Platform and Product",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-11-04",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:45e4617d-d658-4b30-8dc9-378ca84a027a",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Data Connectors",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
+   "source": "lever",
+   "tags": [
+    "Research",
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-11-04",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Cybersecurity and Infrastructure Security Agency:OEE-SFSIN-13103062-27-TA",
+   "company": "Cybersecurity and Infrastructure Security Agency",
+   "title": "CISA - Scholarship for Service (SFS) Internship - Accepting Resumes, Transcripts, and SFS Agreements",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/891497900",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-11-03",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
+   "company": "Palantir",
+   "title": "Finance Operator Intern",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-10-31",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:National Institute of Standards and Technology:SHIP-2027-0002",
+   "company": "National Institute of Standards and Technology",
+   "title": "Summer High-school Intern Program (SHIP) -Gaithersburg, MD (Volunteer; STEM Fields)",
+   "location": "Gaithersburg, Maryland",
+   "url": "https://www.usajobs.gov:443/job/891154500",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-10-31",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:National Institute of Standards and Technology:SHIP-2027-0003",
+   "company": "National Institute of Standards and Technology",
+   "title": "Summer High-school Intern Program (SHIP) - Boulder, CO (Volunteer; STEM Fields)",
+   "location": "Boulder, Colorado",
+   "url": "https://www.usajobs.gov:443/job/891154800",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-10-31",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:b3d81928-6c26-432f-8a0a-36602c2eefcb",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-10-22",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Query Engines",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-10-19",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:National Institute of Standards and Technology:SURF-2027-0001",
+   "company": "National Institute of Standards and Technology",
+   "title": "Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields)",
+   "location": "Gaithersburg, Maryland",
+   "url": "https://www.usajobs.gov:443/job/889003500",
+   "source": "usajobs",
+   "tags": [
+    "Research",
+    "Government"
+   ],
+   "posted": "2026-10-16",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:National Institute of Standards and Technology:SURF-2027-0002",
+   "company": "National Institute of Standards and Technology",
+   "title": "Summer Undergraduate Research Fellowship (SURF) Program - Boulder, CO (STEM Fields)",
+   "location": "Boulder, Colorado",
+   "url": "https://www.usajobs.gov:443/job/889006800",
+   "source": "usajobs",
+   "tags": [
+    "Research",
+    "Government"
+   ],
+   "posted": "2026-10-16",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Air Force Civilian Career Training:K-27-DHA-13050750-BJM",
+   "company": "Air Force Civilian Career Training",
+   "title": "Engineer (Palace Acquire Intern)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/887072300",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-10-01",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Air Force Civilian Career Training:D-27-DHA-0401-0819-7-9-MDL",
+   "company": "Air Force Civilian Career Training",
+   "title": "Engineer (Place Acquire Intern)",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/888775700",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-10-01",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Air Force Civilian Career Training:DHA-FY26/27-PCIP-JDC",
+   "company": "Air Force Civilian Career Training",
+   "title": "STUDENT TRAINEE",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/882786200",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-09-01",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Office of Personnel Management:26-CLD-13035827-SV",
+   "company": "Office of Personnel Management",
+   "title": "Student Trainee (Compliance and Policy)",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/880490300",
+   "source": "usajobs",
+   "tags": [
+    "Research",
+    "Advocacy",
+    "Investigation",
+    "Government"
+   ],
+   "posted": "2026-08-13",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:U.S. Coast Guard:ST-13027523-26-LLO",
+   "company": "U.S. Coast Guard",
+   "title": "Morale, Well-being, and Recreation Internship",
+   "location": "Multiple Locations",
+   "url": "https://www.usajobs.gov:443/job/880718800",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-08-12",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:2ad0ab10-34c3-410d-883b-8052864a95cd",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer, Internship - Commercial",
+   "location": "Seoul, South Korea",
+   "url": "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-08-10",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:9db71277-3a9a-481b-a2a3-25c3125b0e8a",
+   "company": "Palantir",
+   "title": "Product Designer, Internship - US Government",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-07-31",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "usajobs:Interior, Bureau of Indian Affairs:ST-26-13014892-CAWV-LNS",
+   "company": "Interior, Bureau of Indian Affairs",
+   "title": "Student Trainee (Administration and Office Support)",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/878753900",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-07-31",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+   "company": "Palantir",
+   "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+   "location": "Chicago, IL",
+   "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-06-24",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:5c4c65c5-77da-4d36-856c-4ade87631019",
+   "company": "Palantir",
+   "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-04-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:e6789b17-62fb-4226-a079-f8c17ff19e2d",
+   "company": "Palantir",
+   "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-03-20",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+   "company": "Palantir",
+   "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-03-20",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:655f9937-a4ce-4e7d-80e2-a6659af07329",
+   "company": "Palantir",
+   "title": "Year at Palantir - Software Engineer, Internship",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-03-20",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:ac0dc094-2480-43c2-8495-26ade227ff4f",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer, Internship - France",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2026-03-10",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:a49d4181-a289-435a-b581-7f5af0497c8e",
+   "company": "Palantir",
+   "title": "Deployment Strategist, Internship - US Government",
+   "location": "Honolulu, HI",
+   "url": "https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-12-11",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:315f695d-04d1-4a9a-848e-cb2bec7a997e",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer, Internship - US Government",
+   "location": "Honolulu, HI",
+   "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-12-11",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:61eaa54c-e1b7-4064-afad-f7df3d48d652",
+   "company": "Palantir",
+   "title": "Neurodivergent Fellowship",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/61eaa54c-e1b7-4064-afad-f7df3d48d652",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-12-07",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:fd952b52-7b9c-4056-a3dd-0bc41fcfe603",
+   "company": "Palantir",
+   "title": "Neurodivergent Fellowship",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/fd952b52-7b9c-4056-a3dd-0bc41fcfe603",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-12-07",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:f221738b-e97c-4ce3-a12a-17ada2b855e4",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Infrastructure",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-08-19",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Production Infrastructure",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+   "source": "lever",
+   "tags": [
+    "Media",
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-08-19",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:8f7bbffa-92aa-4d25-9586-943b3322a27d",
+   "company": "Palantir",
+   "title": "Product Designer, Internship - US Government",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-08-12",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:b229baac-494b-4a0d-9a13-2e38806e06f3",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Infrastructure",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-06-26",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:373367a9-3160-49d8-b7af-2efec062fad1",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Production Infrastructure",
+   "location": "Seattle, WA",
+   "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+   "source": "lever",
+   "tags": [
+    "Media",
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-06-26",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:37964982-9b4c-471e-a1d8-fb8f45d7f116",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Production Infrastructure",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+   "source": "lever",
+   "tags": [
+    "Media",
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-06-26",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:7fa0ceca-c30e-48de-9b27-f98469c374f3",
+   "company": "Palantir",
+   "title": "Meritocracy Fellowship",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2025-04-09",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:373eb939-6f57-4836-8479-be79a5e07249",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship",
+   "location": "Denver, CO",
+   "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2024-08-29",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:fa060d94-f85d-4d02-be58-b81787fe57e5",
+   "company": "Palantir",
+   "title": "Product Designer, Internship - US Government",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2024-08-19",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Defense Tech",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2024-08-05",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Defense Tech",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2024-08-05",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Defense Tech",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2024-08-05",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+   "company": "Palantir",
+   "title": "Information Security Engineer, Internship",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2022-08-03",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:e0010393-c300-446f-bf67-fa2ef067f16f",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer, Internship - US Government",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2022-06-30",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:7d69cf8a-06fd-4f05-bd84-27149db29c4d",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2022-06-30",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer, Internship - US Government",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2021-07-01",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:bdcfb29f-4f27-42de-933f-7f83a359b9f0",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2021-07-01",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2021-07-01",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:1a935143-e857-480c-bc5a-ad625d754eb6",
+   "company": "Palantir",
+   "title": "Product Designer, Internship",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2019-10-10",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "lever:Palantir:09846827-b931-4a9f-bd64-c3bb8860187b",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
+   "location": "New York, NY",
+   "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
+   "source": "lever",
+   "tags": [
+    "Government",
+    "Investigation"
+   ],
+   "posted": "2016-10-06",
+   "first_seen": "2026-12-24"
+  }
+ ]
 }
