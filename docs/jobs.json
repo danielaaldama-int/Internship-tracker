@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:54:02Z",
+ "updated": "2026-12-25T13:48:44Z",
  "fields": [
   "Legal",
   "Consulting",
@@ -49,6 +49,20 @@
   }
  ],
  "jobs": [
+  {
+   "id": "greenhouse:ProPublica:4617572006",
+   "company": "ProPublica",
+   "title": "Local Reporting Network Fellow",
+   "location": "Remote, United States",
+   "url": "https://job-boards.greenhouse.io/propublica/jobs/4617572006",
+   "source": "greenhouse",
+   "tags": [
+    "Journalism",
+    "Investigation"
+   ],
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
   {
    "id": "usajobs:U.S. Army Corps of Engineers:CEDC-27-13151069-PI",
    "company": "U.S. Army Corps of Engineers",
@@ -453,20 +467,6 @@
     "Government"
    ],
    "posted": "2026-12-04",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "greenhouse:ProPublica:4617572006",
-   "company": "ProPublica",
-   "title": "Local Reporting Network Fellow",
-   "location": "Remote, United States",
-   "url": "https://job-boards.greenhouse.io/propublica/jobs/4617572006",
-   "source": "greenhouse",
-   "tags": [
-    "Journalism",
-    "Investigation"
-   ],
-   "posted": "2026-12-03",
    "first_seen": "2026-12-24"
   },
   {
