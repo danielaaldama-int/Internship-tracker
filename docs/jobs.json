@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:58:06Z",
+ "updated": "2026-12-29T13:54:49Z",
  "fields": [
   "Legal",
   "Consulting",
@@ -49,6 +49,58 @@
   }
  ],
  "jobs": [
+  {
+   "id": "usajobs:Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys:27-NDTX-13153417-VNLS",
+   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "title": "Summer Public Affairs Intern (Student Volunteer)",
+   "location": "Dallas, Texas",
+   "url": "https://www.usajobs.gov:443/job/898030100",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "usajobs:Government Accountability Office:ITC-27-DE-13134201",
+   "company": "Government Accountability Office",
+   "title": "Student Trainee (Information Technology)",
+   "location": "District of Columbia, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897954000",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "usajobs:Government Accountability Office:ITC-27-DE-13134487",
+   "company": "Government Accountability Office",
+   "title": "Student Trainee (Information Technology)",
+   "location": "District of Columbia, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/897953400",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "usajobs:Bonneville Power Administration:27-BPA-0002036-13152751-INT",
+   "company": "Bonneville Power Administration",
+   "title": "Student Trainee (Realty Specialist)",
+   "location": "Portland, Oregon",
+   "url": "https://www.usajobs.gov:443/job/898018600",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-29"
+  },
   {
    "id": "greenhouse:ProPublica:4617572006",
    "company": "ProPublica",
@@ -156,19 +208,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "usajobs:Customs and Border Protection:OFO-DE-(INT)-13128398-RK",
-   "company": "Customs and Border Protection",
-   "title": "Student Trainee (Administrative & Office Support)",
-   "location": "Multiple Locations",
-   "url": "https://www.usajobs.gov:443/job/897128700",
-   "source": "usajobs",
-   "tags": [
-    "Government"
-   ],
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "usajobs:Veterans Health Administration:CBSS-13150874-27-CA",
    "company": "Veterans Health Administration",
    "title": "Student Trainee (Administrative/Office Management)",
@@ -203,19 +242,6 @@
    "source": "usajobs",
    "tags": [
     "Legal",
-    "Government"
-   ],
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "usajobs:Defense Commissary Agency:DECA-27-13149381-PW-DE",
-   "company": "Defense Commissary Agency",
-   "title": "Student Trainee (Sales Store Checker)",
-   "location": "Fort Knox, Kentucky",
-   "url": "https://www.usajobs.gov:443/job/897278100",
-   "source": "usajobs",
-   "tags": [
     "Government"
    ],
    "posted": "2026-12-18",
@@ -295,32 +321,6 @@
    "source": "usajobs",
    "tags": [
     "Legal",
-    "Government"
-   ],
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "usajobs:US Army Civilian Human Resources Agency:CHAR-27-13137269-PI",
-   "company": "US Army Civilian Human Resources Agency",
-   "title": "Student Trainee (Public Affairs)",
-   "location": "Fort Shafter, Hawaii",
-   "url": "https://www.usajobs.gov:443/job/896373600",
-   "source": "usajobs",
-   "tags": [
-    "Government"
-   ],
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "usajobs:US Army Civilian Human Resources Agency:CHAR-27-13138251-PI",
-   "company": "US Army Civilian Human Resources Agency",
-   "title": "Student Trainee (Public Affairs)",
-   "location": "Sacramento, California",
-   "url": "https://www.usajobs.gov:443/job/896380200",
-   "source": "usajobs",
-   "tags": [
     "Government"
    ],
    "posted": "2026-12-16",
