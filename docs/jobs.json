@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:54:49Z",
+ "updated": "2026-12-30T13:54:13Z",
  "fields": [
   "Legal",
   "Consulting",
@@ -13,7 +13,7 @@
   "Social Impact",
   "Forensic"
  ],
- "count": 86,
+ "count": 87,
  "stats": {
   "employers_ok": 13,
   "usajobs": "ok"
@@ -49,6 +49,33 @@
   }
  ],
  "jobs": [
+  {
+   "id": "usajobs:National Institute of Food and Agriculture:NIFA-PATH27Y-13152273-OAD",
+   "company": "National Institute of Food and Agriculture",
+   "title": "Student Trainee (Social Science/Biological Science)",
+   "location": "Kansas City, Missouri",
+   "url": "https://www.usajobs.gov:443/job/898155800",
+   "source": "usajobs",
+   "tags": [
+    "Government"
+   ],
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "usajobs:Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys:27-NDTX-13153356-VNLS",
+   "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "title": "Summer College Interns - Civil Division (Student Non-Law Volunteer)",
+   "location": "Dallas, Texas",
+   "url": "https://www.usajobs.gov:443/job/898171600",
+   "source": "usajobs",
+   "tags": [
+    "Legal",
+    "Government"
+   ],
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "usajobs:Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys:27-NDTX-13153417-VNLS",
    "company": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
@@ -202,19 +229,6 @@
    "source": "usajobs",
    "tags": [
     "Legal",
-    "Government"
-   ],
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "usajobs:Veterans Health Administration:CBSS-13150874-27-CA",
-   "company": "Veterans Health Administration",
-   "title": "Student Trainee (Administrative/Office Management)",
-   "location": "Columbia, Missouri",
-   "url": "https://www.usajobs.gov:443/job/897655500",
-   "source": "usajobs",
-   "tags": [
     "Government"
    ],
    "posted": "2026-12-22",
