@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:54:13Z",
+ "updated": "2026-12-31T13:54:37Z",
  "fields": [
   "Legal",
   "Consulting",
@@ -13,7 +13,7 @@
   "Social Impact",
   "Forensic"
  ],
- "count": 87,
+ "count": 85,
  "stats": {
   "employers_ok": 13,
   "usajobs": "ok"
@@ -275,19 +275,6 @@
    "first_seen": "2026-12-24"
   },
   {
-   "id": "usajobs:Federal Energy Regulatory Commission:FERC-OED-INTRN-27-13147625",
-   "company": "Federal Energy Regulatory Commission",
-   "title": "Student Trainee (Human Resources Administration)",
-   "location": "District of Columbia, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/897037700",
-   "source": "usajobs",
-   "tags": [
-    "Government"
-   ],
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "usajobs:U.S. Army Corps of Engineers:CEDC-26-13148678-PI-S",
    "company": "U.S. Army Corps of Engineers",
    "title": "STUDENT TRAINEE (ENGINEERING AND ARCHITECTURE)",
@@ -321,20 +308,6 @@
    "url": "https://www.usajobs.gov:443/job/896620600",
    "source": "usajobs",
    "tags": [
-    "Government"
-   ],
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "usajobs:Federal Energy Regulatory Commission:FERC-WIDE-INTRN-27-13144918",
-   "company": "Federal Energy Regulatory Commission",
-   "title": "Student Trainee (Legal)",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/896723900",
-   "source": "usajobs",
-   "tags": [
-    "Legal",
     "Government"
    ],
    "posted": "2026-12-16",
