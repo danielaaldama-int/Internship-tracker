@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:54:37Z",
+ "updated": "2027-01-01T13:52:11Z",
  "fields": [
   "Legal",
   "Consulting",
@@ -49,6 +49,20 @@
   }
  ],
  "jobs": [
+  {
+   "id": "usajobs:Architect of the Capitol:AOCINTERN-2027-01",
+   "company": "Architect of the Capitol",
+   "title": "Office Clerk (Student Intern)",
+   "location": "Washington, District of Columbia",
+   "url": "https://www.usajobs.gov:443/job/898443600",
+   "source": "usajobs",
+   "tags": [
+    "Legal",
+    "Government"
+   ],
+   "posted": "2026-12-31",
+   "first_seen": "2027-01-01"
+  },
   {
    "id": "usajobs:National Institute of Food and Agriculture:NIFA-PATH27Y-13152273-OAD",
    "company": "National Institute of Food and Agriculture",
@@ -713,22 +727,6 @@
     "Government"
    ],
    "posted": "2026-09-01",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "usajobs:Office of Personnel Management:26-CLD-13035827-SV",
-   "company": "Office of Personnel Management",
-   "title": "Student Trainee (Compliance and Policy)",
-   "location": "Washington, District of Columbia",
-   "url": "https://www.usajobs.gov:443/job/880490300",
-   "source": "usajobs",
-   "tags": [
-    "Research",
-    "Advocacy",
-    "Investigation",
-    "Government"
-   ],
-   "posted": "2026-08-13",
    "first_seen": "2026-12-24"
   },
   {
